@@ -7,9 +7,9 @@
 <meta name="description" content="Original paintings, signed and numbered Giclée editions, prints and books by Thomas Trey Allen, Master Photographer, painter and author. Black Canyon, Colorado and Gardens Unbound series.">
 <meta property="og:title" content="Buckskin Artisan Studios">
 <meta property="og:description" content="Paintings, Prose &amp; Original Works by Thomas Trey Allen">
-<meta property="og:image" content="images/brand/BAS_Cover_Come_Away_A_While.jpg">
-<link rel="icon" type="image/png" href="images/brand/favicon.png">
-<link rel="apple-touch-icon" href="images/brand/apple-touch-icon.png">
+<meta property="og:image" content="BAS_Cover_Come_Away_A_While.jpg">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5/600.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5/600-italic.css">
@@ -172,7 +172,7 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
-    <a class="brand" href="#top"><img src="images/brand/bas-mark.jpg" alt="">Buckskin Artisan Studios</a>
+    <a class="brand" href="#top"><img src="bas-mark.jpg" alt="">Buckskin Artisan Studios</a>
     <button class="menu-btn" aria-expanded="false" aria-controls="navlinks">Menu</button>
     <ul id="navlinks">
       <li><a href="#gallery">Gallery</a></li>
@@ -185,7 +185,7 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
 </nav>
 
 <header id="top" class="hero">
-  <img id="hero-img" src="images/brand/BAS_Cover_Come_Away_A_While.jpg" alt="Buckskin Artisan Studios: Thomas Trey Allen. Paintings, Prose &amp; Original Works., on the painting Come Away a While">
+  <img id="hero-img" src="BAS_Cover_Come_Away_A_While.jpg" alt="Buckskin Artisan Studios: Thomas Trey Allen. Paintings, Prose &amp; Original Works., on the painting Come Away a While">
   <p class="hero-cap">Banner painting: <a href="#come-away-a-while" data-id="come-away-a-while" id="hero-cap">Come Away a While</a></p>
 </header>
 <script>
@@ -195,7 +195,7 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
          ["BAS_Cover_The_Bright_Defiance.jpg","The Bright Defiance","the-bright-defiance"]];
   var b=B[Math.floor(Math.random()*B.length)];
   var img=document.getElementById("hero-img"), cap=document.getElementById("hero-cap");
-  img.src="images/brand/"+b[0];
+  img.src=""+b[0];
   img.alt="Buckskin Artisan Studios: Thomas Trey Allen. Paintings, Prose & Original Works., on the painting "+b[1];
   cap.textContent=b[1]; cap.href="#"+b[2]; cap.dataset.id=b[2];
 })();
@@ -270,7 +270,7 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
       </table>
     </div>
     <p class="notes">Rates are for delivery within the continental United States. Signed &amp; numbered Giclées come to the studio first to be signed, numbered and titled by hand before they ship to you.</p>
-    <p class="notes"><a href="images/brand/BAS_Price_Guide.jpg" download>Download the price guide (image)</a></p>
+    <p class="notes"><a href="BAS_Price_Guide.jpg" download>Download the price guide (image)</a></p>
   </div>
 </section>
 
@@ -280,7 +280,7 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
     <h2 id="books-h">Books by Thomas Trey Allen</h2>
     <p class="lede">Two nonpartisan books for citizens, written, edited and published from this same studio.</p>
     <div class="books-wrap">
-    <img class="books-img" src="images/brand/two-books.jpg" alt="Common Sense and The News We Seek Again, side by side. Two books. One idea. Read it. Then decide." loading="lazy">
+    <img class="books-img" src="two-books.jpg" alt="Common Sense and The News We Seek Again, side by side. Two books. One idea. Read it. Then decide." loading="lazy">
     <div class="books">
       <article class="book">
         <h3>Common Sense</h3>
@@ -308,7 +308,7 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
 
 <section id="about" class="alt" aria-labelledby="about-h">
   <div class="wrap about">
-    <img src="images/brand/trey-allen-portrait.jpg" alt="Portrait of Thomas Trey Allen" width="600" height="750" loading="lazy">
+    <img src="trey-allen-portrait.jpg" alt="Portrait of Thomas Trey Allen" width="600" height="750" loading="lazy">
     <div>
       <p class="eyebrow">About the Artist</p>
       <h2 id="about-h">Thomas Trey Allen</h2>
@@ -342,7 +342,7 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
 </section>
 
 <footer>
-  <img src="images/brand/bas-mark.jpg" alt="The Rocking B.A.S. brand">
+  <img src="bas-mark.jpg" alt="The Rocking B.A.S. brand">
   <div>© 2026 Buckskin Artisan Studios · Thomas Trey Allen · Paintings, Prose &amp; Original Works</div>
   <div>All artwork and images © Thomas Trey Allen. All rights reserved.</div>
   <div style="margin-top:8px"><a href="https://www.facebook.com/buckskinartisanstudios" target="_blank" rel="noopener" style="color:#E3C9A3">facebook.com/buckskinartisanstudios</a></div>
@@ -399,7 +399,7 @@ document.getElementById("price-rows").innerHTML =
   PRICES.map(r => "<tr>" + r.map(c => `<td>${c}</td>`).join("") + "</tr>").join("");
 
 function cardHTML(p){
-  const imgs = p.images.map(i => `<img src="images/thumbs/${i.file}" width="${i.w}" height="${i.h}" alt="${esc(p.title)}" loading="lazy">`).join("");
+  const imgs = p.images.map(i => `<img src="${i.file.replace(".jpg","-t.jpg")}" width="${i.w}" height="${i.h}" alt="${esc(p.title)}" loading="lazy">`).join("");
   return `<button class="card" data-id="${p.id}"><div class="frame">${p.images.length>1?`<div class="pair">${imgs}</div>`:imgs}</div>
     <p class="t">${esc(p.title)}</p><p class="m">${esc(details(p))}</p></button>`;
 }
@@ -413,7 +413,7 @@ document.getElementById("series-wrap").innerHTML = SERIES.map(s => {
 const f = PAINTINGS.find(p => p.id===FEATURED);
 const firstLine = f.story.find(x => x.length > 60) || f.story[0];
 document.getElementById("featured").innerHTML = `
-  <figure data-id="${f.id}"><img src="images/full/${f.images[0].file}" alt="${esc(f.title)}" loading="lazy"></figure>
+  <figure data-id="${f.id}"><img src="${f.images[0].file}" alt="${esc(f.title)}" loading="lazy"></figure>
   <div><p class="eyebrow">Featured · The artist's favorite of the Black Canyon Series</p>
   <h2 id="featured-h">${esc(f.title)}</h2><p class="details">${esc(details(f))}</p>
   <blockquote>${esc(firstLine)}</blockquote>
@@ -429,7 +429,7 @@ function show(i){
   cur = (i + ORDER.length) % ORDER.length; const p = ORDER[cur];
   const box = document.getElementById("lb-img");
   box.className = "lb-img" + (p.images.length>1 ? " two" : "");
-  box.innerHTML = p.images.map(im => `<img src="images/full/${im.file}" alt="${esc(p.title)}">`).join("");
+  box.innerHTML = p.images.map(im => `<img src="${im.file}" alt="${esc(p.title)}">`).join("");
   document.getElementById("lb-series").textContent = seriesName(p.series);
   document.getElementById("lb-title").textContent = p.title;
   document.getElementById("lb-details").textContent = details(p);
