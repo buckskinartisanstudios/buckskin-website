@@ -104,6 +104,17 @@ td:first-child{font-weight:600}
 .offer strong{font-family:var(--display);font-size:21px;display:block;line-height:1.2;margin-bottom:4px}
 .offer span{font-size:14px;color:var(--ink-soft)}
 
+/* how to buy */
+.howto{border-bottom:1px solid var(--line);padding-bottom:48px}
+.steps{list-style:none;counter-reset:st;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.steps li{counter-increment:st;background:var(--paper);border:1px solid var(--line);padding:20px 18px 18px;position:relative}
+.steps li::before{content:counter(st);display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--copper);color:var(--paper);font-weight:600;margin-bottom:10px}
+.steps strong{font-family:var(--display);font-size:22px;display:block;line-height:1.2;margin-bottom:6px}
+.steps span{font-size:15px;color:var(--ink-soft)}
+/* podcast */
+.podcast{margin-top:48px;max-width:860px}
+.video{position:relative;aspect-ratio:16/9;background:#1E140D;box-shadow:0 18px 40px -18px rgba(43,29,19,.5)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 /* books */
 .books-wrap{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:36px;align-items:start}
 .books-img{width:100%;box-shadow:0 18px 40px -18px rgba(43,29,19,.5)}
@@ -176,6 +187,7 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
     <button class="menu-btn" aria-expanded="false" aria-controls="navlinks">Menu</button>
     <ul id="navlinks">
       <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#how-to-buy">How to Buy</a></li>
       <li><a href="#prices">Price Guide</a></li>
       <li><a href="#books">Books</a></li>
       <li><a href="#about">About</a></li>
@@ -233,7 +245,18 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
 
 <section id="prices" class="alt" aria-labelledby="prices-h">
   <div class="wrap">
-    <p class="eyebrow">Ways to Own the Work</p>
+    <div id="how-to-buy" class="howto">
+      <p class="eyebrow">How to Buy</p>
+      <h2>Simple, personal and secure</h2>
+      <p class="lede">There's no online shopping cart here. Every order is handled by me, personally.</p>
+      <ol class="steps">
+        <li><strong>Choose your piece</strong><span>Browse the gallery, then pick a format and size from the price guide below.</span></li>
+        <li><strong>Message me</strong><span>Email <a href="mailto:Trey@buckskinartisanstudios.com">Trey@buckskinartisanstudios.com</a>, or message Buckskin Artisan Studios on <a href="https://m.me/buckskinartisanstudios" target="_blank" rel="noopener">Facebook</a> or <a href="https://ig.me/m/buckskinartisanstudios" target="_blank" rel="noopener">Instagram</a>. Tell me the painting, format and size.</span></li>
+        <li><strong>Pay securely by card</strong><span>I'll reply with your exact total, including shipping and any sales tax, and a secure payment link from Square. Pay with any major credit or debit card. Your card details go directly to Square's encrypted system and are never seen or stored by me.</span></li>
+        <li><strong>Delivered within four weeks</strong><span>Often sooner. Signed &amp; numbered Giclées come to the studio first to be signed, numbered and titled by hand.</span></li>
+      </ol>
+    </div>
+    <p class="eyebrow" style="margin-top:56px">Ways to Own the Work</p>
     <h2 id="prices-h">Print &amp; Canvas Price Guide</h2>
     <div class="offer">
       <div><strong>Originals</strong><span>The one-of-a-kind painting or drawing. Priced individually. Message me for any piece.</span></div>
@@ -250,7 +273,7 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
     <ul class="notes">
       <li>Not every painting falls within these standard sizes. Pricing for other sizes is given on request.</li>
       <li>Originals are priced individually. Message me for the size and price of any piece.</li>
-      <li>Shipping, handling and sales tax are added at checkout.</li>
+      <li>Shipping, handling and any sales tax are added to your total when you order.</li>
       <li><strong>Orders are delivered within four weeks, often sooner.</strong></li>
     </ul>
     <h3 style="margin-top:36px">Shipping &amp; Handling</h3>
@@ -303,6 +326,12 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
       </article>
     </div>
     </div>
+    <div class="podcast">
+      <h3>Podcast: RJ's Audiobook Emporium — <em>Common Sense</em></h3>
+      <p class="notes" style="margin:0 0 14px">Narrator RJ Malyk, the voice of the <em>Common Sense</em> audiobook, talks with me about the book in this 29-minute episode.</p>
+      <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/mJABaNpZhnQ" title="RJ's Audiobook Emporium: Common Sense with Thomas Trey Allen" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <p class="notes"><a href="https://www.youtube.com/watch?v=mJABaNpZhnQ" target="_blank" rel="noopener">Watch on YouTube</a></p>
+    </div>
   </div>
 </section>
 
@@ -331,11 +360,15 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
   <div class="wrap">
     <p class="eyebrow" style="color:var(--tan)">Message Me</p>
     <h2 id="contact-h">Interested in a piece?</h2>
-    <p>Ask about an original, a signed &amp; numbered Giclée, a print, or a size that isn't on the chart. I answer every message personally.</p>
+    <p>Ask about an original, a signed &amp; numbered Giclée, a print, or a size that isn't on the chart. I answer every message personally, and when you're ready, I'll send a secure Square payment link so you can pay by card.</p>
     <div class="buttons">
       <a class="btn solid" href="mailto:Trey@buckskinartisanstudios.com?subject=Buckskin%20Artisan%20Studios%20inquiry">Email Trey</a>
       <a class="btn" href="https://m.me/buckskinartisanstudios" target="_blank" rel="noopener">Message on Facebook</a>
+      <a class="btn" href="https://ig.me/m/buckskinartisanstudios" target="_blank" rel="noopener">Message on Instagram</a>
+    </div>
+    <div class="buttons" style="margin-top:12px">
       <a class="btn" href="https://www.facebook.com/buckskinartisanstudios" target="_blank" rel="noopener">Follow on Facebook</a>
+      <a class="btn" href="https://www.instagram.com/buckskinartisanstudios/" target="_blank" rel="noopener">Follow on Instagram</a>
     </div>
     <span class="email">Trey@buckskinartisanstudios.com</span>
   </div>
@@ -345,7 +378,8 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
   <img src="bas-mark.jpg" alt="The Rocking B.A.S. brand">
   <div>© 2026 Buckskin Artisan Studios · Thomas Trey Allen · Paintings, Prose &amp; Original Works</div>
   <div>All artwork and images © Thomas Trey Allen. All rights reserved.</div>
-  <div style="margin-top:8px"><a href="https://www.facebook.com/buckskinartisanstudios" target="_blank" rel="noopener" style="color:#E3C9A3">facebook.com/buckskinartisanstudios</a></div>
+  <div style="margin-top:8px"><a href="https://www.facebook.com/buckskinartisanstudios" target="_blank" rel="noopener" style="color:#E3C9A3">facebook.com/buckskinartisanstudios</a> · <a href="https://www.instagram.com/buckskinartisanstudios/" target="_blank" rel="noopener" style="color:#E3C9A3">Instagram @buckskinartisanstudios</a></div>
+  <div style="margin-top:6px">Secure card payments by Square</div>
 </footer>
 
 <dialog id="lb" aria-labelledby="lb-title">
@@ -363,9 +397,9 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
       <div class="story" id="lb-story"></div>
       <p class="partof" id="lb-partof"></p>
       <div class="buy">
-        Available as an original, a signed &amp; numbered Giclée (limited to 20), an open-edition print, or a canvas print.
+        Available as an original, a signed &amp; numbered Giclée (limited to 20), an open-edition print, or a canvas print. Message me to order, and I'll reply with your total and a secure Square payment link.
         <br><a class="btn solid" id="lb-mail" href="#">Message me about this piece</a>
-        <div style="font-size:14px;margin-top:8px;color:var(--ink-soft)">Trey@buckskinartisanstudios.com · or <a href="https://m.me/buckskinartisanstudios" target="_blank" rel="noopener">message on Facebook</a></div>
+        <div style="font-size:14px;margin-top:8px;color:var(--ink-soft)">Trey@buckskinartisanstudios.com · or message on <a href="https://m.me/buckskinartisanstudios" target="_blank" rel="noopener">Facebook</a> or <a href="https://ig.me/m/buckskinartisanstudios" target="_blank" rel="noopener">Instagram</a></div>
       </div>
     </div>
   </div>
