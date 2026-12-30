@@ -55,8 +55,41 @@
       <div class="story"><p>If your week has been loud, come sit by the river with me for a minute.</p><p>The Roaring Fork River is one of the loudest rivers in Colorado. The name tells you everything — it does not suggest, it announces itself. From its headwaters near Independence Pass all the way down through the Roaring Fork Valley to Glenwood Springs, it has always been a river that insists on being heard.</p><p>And yet on a particular September afternoon, at a particular bend in the river above Aspen, Colorado, with one solitary aspen leaning out over the rocks and a single red shrub burning at the edge of the composition, the Roaring Fork was doing something I had never heard it do before.</p><p>It was almost quiet.</p><p>“The River Learns Silence” holds that moment — the Munchcasso geometry containing the aspen in place while the water finds its way around the stones, the Colorado sky breaking into color above, a painting that is trying its best to stay as still as the afternoon asked it to be. The red shrub in the lower left is the painting’s heartbeat — the one warm note that keeps the silence from becoming absence.</p><p>Where do you go to find your quiet?</p></div>
       <p class="partof">Part of the Colorado Series — from original photographs taken along the Roaring Fork River near Aspen, Colorado.</p>
       <div class="buy" id="order"><h2 class="buyh">Bring it home</h2>
-        <p>Available as a signed &amp; numbered Giclée (limited to 20), an open-edition print, a canvas print, or the original. This painting's proportions don't match the standard print sizes, so prints are sized and priced to order. Ask and I'll reply with sizes and prices, usually the same day.</p>
-        <a class="btn solid" href="mailto:Trey@buckskinartisanstudios.com?subject=Print%20prices%3A%20The%20River%20Learns%20Silence&amp;body=Hi%20Trey%2C%0A%0ACould%20you%20send%20me%20print%20prices%20for%20%22The%20River%20Learns%20Silence%22%3F%0A%0AFormat%20I%27m%20interested%20in%20%28Gicl%C3%A9e%2C%20open%20edition%20or%20canvas%29%3A%0AApproximate%20size%3A%0AShip%20to%20%28city%2C%20state%2C%20ZIP%29%3A%0A%0AThanks%21">Ask for print sizes &amp; prices</a> <a class="btn" href="mailto:Trey@buckskinartisanstudios.com?subject=Inquiry%3A%20The%20River%20Learns%20Silence&amp;body=Hi%20Trey%2C%0A%0AI%27m%20interested%20in%20%22The%20River%20Learns%20Silence%22%20%28Acrylic%20on%20canvas%20%C2%B7%2024%20%C3%97%2037.25%20in%20%C2%B7%202026%29.%0A%0A">Ask about the original</a><div class="bsmall">Trey@buckskinartisanstudios.com · or message on <a href="https://m.me/buckskinartisanstudios" target="_blank" rel="noopener">Facebook</a> or <a href="https://ig.me/m/buckskinartisanstudios" target="_blank" rel="noopener">Instagram</a> · <a href="order.html">How ordering works</a></div></div>
+        <p class="froms">Signed &amp; numbered Giclée at the original size: <strong>$580</strong> · Open-edition prints from <strong>$575</strong> · Canvas prints from <strong>$1,260</strong></p>
+        <div class="ow">
+          <label class="fm">Format<select id="ow-f"><option value="0">Open-edition print, unmounted</option><option value="1">Open-edition print, mounted on board</option><option value="2">Signed &amp; numbered Giclée</option><option value="3">Framed signed &amp; numbered Giclée</option><option value="4">Canvas board print</option><option value="5">Gallery-wrapped canvas</option></select></label>
+          <label>Size (inches)<select id="ow-s"></select></label>
+        </div>
+        <p class="owp"><span id="ow-price"></span> <span class="bsmall" id="ow-note">plus shipping and any sales tax</span></p>
+        <a class="btn solid" id="ow-go" href="#">Order this print</a> <a class="btn" href="mailto:Trey@buckskinartisanstudios.com?subject=Inquiry%3A%20The%20River%20Learns%20Silence&amp;body=Hi%20Trey%2C%0A%0AI%27m%20interested%20in%20%22The%20River%20Learns%20Silence%22%20%28Acrylic%20on%20canvas%20%C2%B7%2024%20%C3%97%2037.25%20in%20%C2%B7%202026%29.%0A%0A">Ask about the original</a>
+        <p class="bsmall" style="margin-top:10px">Clicking the button opens an email with your choices filled in. I'll reply personally with your exact total and a secure Square payment link. Signed &amp; numbered Giclées are printed only at the painting's original size, limited to 20, and signed, numbered and titled by hand. Open-edition and canvas prints come in smaller sizes too, and other sizes are available on request.</p>
+        <div class="bsmall">Trey@buckskinartisanstudios.com · or message on <a href="https://m.me/buckskinartisanstudios" target="_blank" rel="noopener">Facebook</a> or <a href="https://ig.me/m/buckskinartisanstudios" target="_blank" rel="noopener">Instagram</a> · <a href="order.html">How ordering works</a></div>
+        <script>(function(){const O=[[["custom", null]], [["24x37.25", 575]], [["24x37.25", 580]], [["24x37.25", 1015]], [["24x37.25", 1260]], [["24x37.25", 1690]]],F=["Open-edition print, unmounted", "Open-edition print, mounted on board", "Signed & numbered Gicl\u00e9e", "Framed signed & numbered Gicl\u00e9e", "Canvas board print", "Gallery-wrapped canvas"],T="The River Learns Silence",P=[],E="Trey@buckskinartisanstudios.com",OS="24x37.25";
+        const $=id=>document.getElementById(id),f=$("ow-f"),s=$("ow-s"),pr=$("ow-price"),note=$("ow-note"),go=$("ow-go"),ps=$("ow-p");
+        const lab=k=>k==="custom"?"Sized to order":k.replace("x"," × ")+(k===OS?" (original size)":"");
+        const money=n=>"$"+n.toLocaleString("en-US");
+        function sizes(){const v=s.value;s.innerHTML=O[f.value].map(o=>`<option value="${o[0]}">${lab(o[0])}</option>`).join("");
+          if([...s.options].some(o=>o.value===v))s.value=v;else if([...s.options].some(o=>o.value===OS))s.value=OS;upd();}
+        function upd(){const o=O[f.value].find(x=>x[0]===s.value),both=ps&&ps.value==="2",n=both?2:1;
+          const what=P.length?(both?"Both paintings (the full diptych): "+T:P[ps.value]):T;
+          const sizeTxt=s.value==="custom"?"Please suggest sizes":s.value.replace("x"," × ")+" in"+(P.length&&both?" each":"")+(s.value===OS?" (original size)":"");
+          let priceTxt;
+          if(o[1]){pr.textContent=money(o[1]*n);note.textContent=(both?"for both ("+money(o[1])+" each), ":"")+"plus shipping and any sales tax";priceTxt=money(o[1]*n)+(both?" ("+money(o[1])+" each)":"")+" plus shipping and any sales tax";go.textContent="Order this print";}
+          else{pr.textContent="Price on request";note.textContent="I'll reply with the price, usually the same day";priceTxt="Please send me the price";go.textContent="Ask for the price";}
+          const body=`Hi Trey,
+
+I'd like to order:
+Painting: ${what}
+Format: ${F[f.value]}${both?" (2 prints, one of each)":""}
+Size: ${sizeTxt}
+Price: ${priceTxt}
+
+Ship to (city, state, ZIP):
+
+Thanks!`;
+          go.href=`mailto:${E}?subject=${encodeURIComponent((o[1]?"Order: ":"Price request: ")+(P.length&&!both?P[ps.value]:T)+" ("+F[f.value]+")")}&body=${encodeURIComponent(body)}`;}
+        f.value="2";f.onchange=sizes;s.onchange=upd;if(ps)ps.onchange=upd;sizes();})();</script>
+      </div>
     </div>
   </article>
   <div class="pn"><a href="the-mountain-remembers.html">‹ The Mountain Remembers</a><a href="the-shape-of-seeing.html">The Shape of Seeing ›</a></div>
