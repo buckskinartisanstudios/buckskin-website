@@ -68,6 +68,10 @@ h3{font-family:var(--display);font-weight:600;font-size:30px;line-height:1.15;ma
 .card .t{font-family:var(--display);font-weight:600;font-size:21px;line-height:1.2;margin:12px 2px 2px}
 .card .m{font-size:13px;color:var(--ink-soft);margin:0 2px;letter-spacing:.03em}
 
+.process{border-left:3px solid var(--copper,#A4521F);padding:4px 0 4px 18px;margin:18px 0 22px}
+.process h3{font-family:var(--display);font-weight:600;font-size:24px;margin:0 0 6px}
+.process p{margin:0}
+.series-head a.gp{font-size:15px;white-space:nowrap}
 /* price */
 .table-wrap{overflow-x:auto;border:1px solid var(--ink);background:var(--paper)}
 table{border-collapse:collapse;width:100%;min-width:760px;font-size:15px}
@@ -186,6 +190,14 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
 .art .partof{font-style:italic;color:var(--ink-soft);font-size:15px;border-top:1px solid var(--line);padding-top:14px}
 .art .buy{background:var(--paper);border:1px solid var(--line);padding:18px;margin:20px 0 0;font-size:15px}
 .art .buy .btn{margin-top:12px}
+.buyh{font-family:var(--display);font-weight:600;font-size:26px;margin:0 0 6px}
+.froms{margin:0 0 12px}
+.ow{display:flex;gap:12px;flex-wrap:wrap}
+.ow label:first-child{flex:1.7}
+.ow label{display:flex;flex-direction:column;font-size:14px;color:var(--ink-soft);flex:1;min-width:150px}
+.ow select{font:inherit;font-size:16px;padding:8px;margin-top:4px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.owp{margin:12px 0 0;font-size:22px;font-family:var(--display);font-weight:600}
+.bsmall{font-size:14px;margin-top:8px;color:var(--ink-soft);font-family:var(--body,inherit);font-weight:400}
 .pn{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding:22px 0;font-size:15px}
 .more{padding:10px 0 60px}
 .more h2{font-family:var(--display);font-weight:600;font-size:30px;margin:0 0 16px}
