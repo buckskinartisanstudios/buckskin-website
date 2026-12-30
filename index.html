@@ -159,6 +159,7 @@ td:first-child{font-weight:600}
 footer{background:#1E140D;color:#BFA88A;font-size:14px;padding:28px 0;text-align:center}
 footer img{display:block;width:min(380px,86%);height:auto;margin:0 auto 16px;border-radius:6px;box-shadow:0 2px 14px rgba(0,0,0,.45)}
 
+a.card{display:block;text-decoration:none;color:inherit}
 /* lightbox */
 dialog{border:0;padding:0;max-width:1180px;width:calc(100% - 32px);max-height:calc(100vh - 32px);background:var(--paper);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.5)}
 dialog::backdrop{background:rgba(20,13,8,.82)}
@@ -268,7 +269,7 @@ dialog::backdrop{background:rgba(20,13,8,.82)}
   <div class="wrap">
     <p class="eyebrow">The Gallery</p>
     <h2 id="gallery-h">Original Works, 2026</h2>
-    <p class="lede">Click any painting to read its story. Every piece is available as an original and as a signed &amp; numbered limited-edition Giclée.</p>
+    <p class="lede">Click any painting to read its story, see its prices and order. Every piece is available as an original and as a signed &amp; numbered limited-edition Giclée.</p>
     <div class="filters" role="group" aria-label="Filter by series">
       <button class="chip" data-f="all" aria-pressed="true">All works</button>
       <button class="chip" data-f="Gardens" aria-pressed="false">Gardens Unbound</button>
@@ -492,8 +493,8 @@ document.getElementById("price-rows").innerHTML =
 
 function cardHTML(p){
   const imgs = p.images.map(i => `<img src="${i.file.replace(".jpg","-t.jpg")}" width="${i.w}" height="${i.h}" alt="${esc(p.title)}" loading="lazy">`).join("");
-  return `<button class="card" data-id="${p.id}"><div class="frame">${p.images.length>1?`<div class="pair">${imgs}</div>`:imgs}</div>
-    <p class="t">${esc(p.title)}</p><p class="m">${esc(details(p))}</p></button>`;
+  return `<a class="card" href="${p.id}.html"><div class="frame">${p.images.length>1?`<div class="pair">${imgs}</div>`:imgs}</div>
+    <p class="t">${esc(p.title)}</p><p class="m">${esc(details(p))}</p></a>`;
 }
 document.getElementById("series-wrap").innerHTML = SERIES.map(s => {
   const items = PAINTINGS.filter(p => p.series===s.key);
@@ -505,11 +506,11 @@ document.getElementById("series-wrap").innerHTML = SERIES.map(s => {
 const f = PAINTINGS.find(p => p.id===FEATURED);
 const firstLine = f.story.find(x => x.length > 60) || f.story[0];
 document.getElementById("featured").innerHTML = `
-  <figure data-id="${f.id}"><img src="${f.images[0].file}" width="${f.images[0].w}" height="${f.images[0].h}" alt="${esc(f.title)}" loading="lazy"></figure>
+  <figure><a href="${f.id}.html"><img src="${f.images[0].file}" width="${f.images[0].w}" height="${f.images[0].h}" alt="${esc(f.title)}" loading="lazy"></a></figure>
   <div><p class="eyebrow">Featured · The artist's favorite of the Black Canyon Series</p>
   <h2 id="featured-h">${esc(f.title)}</h2><p class="details">${esc(details(f))}</p>
   <blockquote>${esc(firstLine)}</blockquote>
-  <button class="btn solid" data-id="${f.id}">Read the story</button></div>`;
+  <a class="btn solid" href="${f.id}.html">Read the story &amp; see prices</a></div>`;
 
 document.querySelectorAll(".chip").forEach(c => c.addEventListener("click", () => {
   document.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", x===c));
@@ -542,7 +543,7 @@ document.getElementById("lb-next").onclick = () => show(cur+1);
 lb.addEventListener("click", e => { if (e.target===lb) lb.close(); });
 lb.addEventListener("close", () => { try { history.replaceState(null, "", location.pathname); } catch(e) {} });
 document.addEventListener("keydown", e => { if(!lb.open) return; if(e.key==="ArrowLeft") show(cur-1); if(e.key==="ArrowRight") show(cur+1); });
-if (location.hash.length > 1) openId(location.hash.slice(1));
+if (location.hash.length > 1 && ORDER.some(p => p.id===location.hash.slice(1))) location.replace(location.hash.slice(1) + ".html");
 
 const mb = document.querySelector(".menu-btn"), nl = document.getElementById("navlinks");
 mb.onclick = () => { const o = nl.classList.toggle("open"); mb.setAttribute("aria-expanded", o); };
