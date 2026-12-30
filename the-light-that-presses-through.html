@@ -84,7 +84,10 @@ Format: ${F[f.value]}${both?" (2 prints, one of each)":""}
 Size: ${sizeTxt}
 Price: ${priceTxt}
 
-Ship to (city, state, ZIP):
+Your name:
+Shipping address (street, city, state, ZIP):
+Phone number:
+Best email to reach you:
 
 Thanks!`;
           go.href=`mailto:${E}?subject=${encodeURIComponent((o[1]?"Order: ":"Price request: ")+(P.length&&!both?P[ps.value]:T)+" ("+F[f.value]+")")}&body=${encodeURIComponent(body)}`;}
